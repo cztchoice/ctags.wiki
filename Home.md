@@ -7,7 +7,7 @@ Authors: universal-ctags developers
 Web Page: https://github.com/universal-ctags/ctags
 
 ## Introduction
-======================================================================
+
 universal-ctags has the objective of continuing the
 development from what existed in the Sourceforge area. Github
 exuberant-ctags repository was started by Reza Jelveh
