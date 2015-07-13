@@ -1,8 +1,6 @@
-# Building universal-ctags
+# Building ctags
 
 [Building with configure](https://github.com/cztchoice/ctags/wiki/Building-with-configure)
-
-[Building using autotools](https://github.com/cztchoice/ctags/wiki/Building-ctags)
 
 [Building hacking using on MS Windows](https://github.com/cztchoice/ctags/wiki/Building-hacking-using-on-MS-Windows)
 
