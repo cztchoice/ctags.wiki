@@ -1,12 +1,14 @@
+# Building universal-ctags
 
-.. include:: autotools.rst
+[Building with configure](https://github.com/cztchoice/ctags/wiki/Building-with-configure)
 
-.. include:: windows.rst
+[Building using autotools](https://github.com/cztchoice/ctags/wiki/Building-ctags)
 
-.. include:: osx.rst
+[Building hacking using on MS Windows](https://github.com/cztchoice/ctags/wiki/Building-hacking-using-on-MS-Windows)
 
-Build system add possibility to change program name
----------------------------------------------------------------------
+[Buidling ctags in OS X](https://github.com/cztchoice/ctags/wiki/Building-on-Mac-OS)
+
+## Build system add possibility to change program name
 
 As on some systems (e.g. BSD) there is a 'ctags' program in the base
 system it's somewhat inconvenient to have the same name for universal-ctags
