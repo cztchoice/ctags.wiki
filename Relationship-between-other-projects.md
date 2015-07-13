@@ -15,27 +15,25 @@ Geany has created a library out of ctags
 Their language parsers have many improvements to various parsers.
 Changes known by devs worth backporting:
 
-* HTML reads <h1><h2><h3> tags
+* HTML reads \<h1\>\<h2\>\<h3\> tags
 * Make has support for targets
-* Various fixes for D parser (c.c), but currently the code diverges
-  from ours to some extent.
-
+* Various fixes for D parser (c.c), but currently the code diverges from ours to some extent.
 
 They have these additional language parsers:
 
-* `Abaqus <http://en.wikipedia.org/wiki/Abaqus>`_
-* `ActionScript <http://en.wikipedia.org/wiki/ActionScript>`_
-* `AsciiDoc <http://en.wikipedia.org/wiki/AsciiDoc>`_
-* `DocBook <http://en.wikipedia.org/wiki/DocBook>`_
-* `Ferite (c.c) <http://en.wikipedia.org/wiki/Ferite>`_
-* `GLSL (c.c) <http://en.wikipedia.org/wiki/OpenGL_Shading_Language>`_
-* `Haskell <http://en.wikipedia.org/wiki/Haskell_%28programming_language%29>`_
-* `Haxe <http://en.wikipedia.org/wiki/Haxe>`_
-* `NSIS <http://en.wikipedia.org/wiki/Nullsoft_Scriptable_Install_System>`_
-* `R <http://en.wikipedia.org/wiki/R_%28programming_language%29>`_
-* `reStructuredText (reST) <http://en.wikipedia.org/wiki/ReStructuredText>`_
-* `txt2tags <http://en.wikipedia.org/wiki/Txt2tags>`_ 
-* `Vala (c.c) <http://en.wikipedia.org/wiki/Vala_%28programming_language%29>`_
+* `Abaqus <http://en.wikipedia.org/wiki/Abaqus>`
+* `ActionScript <http://en.wikipedia.org/wiki/ActionScript>`
+* `AsciiDoc <http://en.wikipedia.org/wiki/AsciiDoc>`
+* `DocBook <http://en.wikipedia.org/wiki/DocBook>`
+* `Ferite (c.c) <http://en.wikipedia.org/wiki/Ferite>`
+* `GLSL (c.c) <http://en.wikipedia.org/wiki/OpenGL_Shading_Language>`
+* `Haskell <http://en.wikipedia.org/wiki/Haskell_%28programming_language%29>`
+* `Haxe <http://en.wikipedia.org/wiki/Haxe>`
+* `NSIS <http://en.wikipedia.org/wiki/Nullsoft_Scriptable_Install_System>`
+* `R <http://en.wikipedia.org/wiki/R_%28programming_language%29>`
+* `reStructuredText (reST) <http://en.wikipedia.org/wiki/ReStructuredText>`
+* `txt2tags <http://en.wikipedia.org/wiki/Txt2tags>`
+* `Vala (c.c) <http://en.wikipedia.org/wiki/Vala_%28programming_language%29>`
 
 These changes have been merged:
 
@@ -44,7 +42,10 @@ These changes have been merged:
 * Some fixes for D parser
 * C++11's enum class/struct support
 
-.. include:: tracking.rst
+Tracking other projects
+----------------------------------------------------------------------
+
+See: https://github.com/cztchoice/ctags/wiki/Tracking-other-projects
 
 Softwares using ctags
 ----------------------------------------------------------------------
