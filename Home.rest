@@ -29,22 +29,44 @@ Contents
 
 [[Introduced changes|Introduced-changes]]
 
+PageBreak oneColumn
+
 [[Choosing a proper parser in ctags|Choosing-a-proper-parser-in-ctags]]
+
+PageBreak oneColumn
 
 [[Building ctags|Building-ctags]]
 
+PageBreak oneColumn
+
 [[Testing ctags|Testing-ctags]]
+
+PageBreak oneColumn
 
 [[Extending ctags with Regex parser(optlib) | Extending-ctags-with-Regex-parser(optlib)]]
 
+PageBreak oneColumn
+
 [[Extending ctags with xcmd | Extending-ctags-with-xcmd]]
+
+PageBreak oneColumn
 
 [[ctags Internal API|ctags-Internal-API]]
 
+PageBreak oneColumn
+
 [[Tips for hacking|Tips-for-hacking]]
+
+PageBreak oneColumn
 
 [[Relationship between other projects|Relationship-between-other-projects]]
 
+PageBreak oneColumn
+
 [[Tag Format|Tag-Format]]
 
+PageBreak oneColumn
+
 [[Developers: who we are|Who-we-are]]
+
+PageBreak oneColumn
