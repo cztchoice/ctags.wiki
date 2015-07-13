@@ -26,24 +26,24 @@ Proofreading and pull-requests are welcome!
 
 ## Contents
 
-[Introduced changes](https://github.com/cztchoice/ctags/wiki/Introduced-changes)
+[[Introduced changes|Introduced-changes]]
 
-[Choosing a proper parser in ctags](https://github.com/cztchoice/ctags/wiki/Choosing-a-proper-parser-in-ctags)
+[[Choosing a proper parser in ctags|Choosing-a-proper-parser-in-ctags]]
 
-[Building ctags](https://github.com/cztchoice/ctags/wiki/Building-ctags)
+[[Building ctags|Building-ctags]]
 
-[Testing ctags](https://github.com/cztchoice/ctags/wiki/Testing-ctags)
+[[Testing ctags|Testing-ctags]]
 
-[Extending ctags with Regex parser(optlib)](https://github.com/cztchoice/ctags/wiki/Extending-ctags-with-Regex-parser(optlib))
+[[Extending ctags with Regex parser(optlib)|Extending-ctags-with-Regex-parser(optlib)]]
 
-[Extending ctags with xcmd](https://github.com/cztchoice/ctags/wiki/Extending-ctags-with-xcmd)
+[[Extending ctags with xcmd|Extending-ctags-with-xcmd]]
 
-[ctags Internal API](https://github.com/cztchoice/ctags/wiki/ctags-Internal-API)
+[[ctags Internal API|ctags-Internal-API]]
 
-[Tips for hacking](https://github.com/cztchoice/ctags/wiki/Tips-for-hacking)
+[[Tips for hacking|Tips-for-hacking]]
 
-[Relationship between other projects](https://github.com/cztchoice/ctags/wiki/Relationship-between-other-projects)
+[[Relationship between other projects|Relationship-between-other-projects]]
 
-[Tag Format](https://github.com/cztchoice/ctags/wiki/Tag-Format)
+[[Tag Format|Tag-Format]]
 
-[Developers: who we are](https://github.com/cztchoice/ctags/wiki/Who-we-are)
+[[Developers: who we are|Who-we-are]]

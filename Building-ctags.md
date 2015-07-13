@@ -1,10 +1,10 @@
 # Building ctags
 
-[Building with configure](https://github.com/cztchoice/ctags/wiki/Building-with-configure)
+[[Building with configure|Building-with-configure]]
 
-[Building hacking using on MS Windows](https://github.com/cztchoice/ctags/wiki/Building-hacking-using-on-MS-Windows)
+[[Building hacking using on MS Windows|Building-hacking-using-on-MS-Windows]]
 
-[Buidling ctags in OS X](https://github.com/cztchoice/ctags/wiki/Building-on-Mac-OS)
+[[Buidling ctags in OS X|Building-on-Mac-OS]]
 
 ## Build system add possibility to change program name
 
