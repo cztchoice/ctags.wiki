@@ -1,4 +1,5 @@
-# Building ctags
+Building ctags
+==============
 
 [[Building with configure|Building-with-configure]]
 
@@ -6,7 +7,8 @@
 
 [[Buidling ctags in OS X|Building-on-Mac-OS]]
 
-## Build system add possibility to change program name
+Build system add possibility to change program name
+---------------------------------------------------
 
 As on some systems (e.g. BSD) there is a 'ctags' program in the base
 system it's somewhat inconvenient to have the same name for universal-ctags
