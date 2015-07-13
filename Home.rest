@@ -1,3 +1,4 @@
+# Universal ctags Hacking guide
 
 Version: Draft
 
@@ -5,7 +6,7 @@ Authors: universal-ctags developers
 
 Web Page: https://github.com/universal-ctags/ctags
 
-Introduction
+## Introduction
 ======================================================================
 universal-ctags has the objective of continuing the
 development from what existed in the Sourceforge area. Github
@@ -23,7 +24,7 @@ development.
 
 Proofreading and pull-requests are welcome!
 
-##Contents
+## Contents
 
 [Introduced changes](https://github.com/cztchoice/ctags/wiki/Introduced-changes)
 
