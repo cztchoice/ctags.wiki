@@ -20,7 +20,8 @@ Output tag stream
 ------------------------------------------------------------
 
 [[output-tag-stream.svg]]
-[[output-tag-stream.png]]
+
+`output-tag-stream <https://github.com/universal-ctags/ctags/blob/master/docs/output-tag-stream.svg>`_
 
 Ctags provides `makeTagEntry` to parsers as an entry point for writing
 tag informations to FILE. `makeTagEntry` calls `writeTagEntry` if the
