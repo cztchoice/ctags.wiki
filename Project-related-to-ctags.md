@@ -1,7 +1,7 @@
 This project:
 https://github.com/universal-ctags/ctags
 
-~~I think it's time to implement a tag style guide to just write tag specification then we can use it to generate tags. This can make people easy to modify the tag error. ~~
+~~I think it's time to implement a tag style guide to just write tag specification then we can use it to generate tags. This can make people easy to modify the tag error.~~
 
 Universal ctags think it is better to use xcmd to call other program generate the more good tags. And the tag specification is enough.
 And then, Where is the default of xcmd?
